@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "imageUrl": "/src/assets/story1.jpg",
+    "title": "City Sunset",
+    "duration": 5000
+  },
+  {
+    "id": 2,
+    "imageUrl": "/src/assets/story2.jpg",
+    "title": "Coffee Time",
+    "duration": 5000
+  },
+  {
+    "id": 3,
+    "imageUrl": "/src/assets/story3.jpg",
+    "title": "Beach Paradise",
+    "duration": 5000
+  },
+  {
+    "id": 4,
+    "imageUrl": "/src/assets/story4.jpg",
+    "title": "Street Art",
+    "duration": 5000
+  },
+  {
+    "id": 5,
+    "imageUrl": "/src/assets/story5.jpg",
+    "title": "Mountain Views",
+    "duration": 5000
+  }
+]
